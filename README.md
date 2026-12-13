@@ -20,7 +20,7 @@ NAME        Sonu Singh  (she/her)
 ROLE        Computer Science Student
 COLLEGE     KG Reddy College of Engineering & Technology
 LOCATION    India 🇮🇳
-FOCUS       AI • AgriTech • HealthTech • Web & Android
+FOCUS       Real World Applications and AI 
 
 currently:
  > building CafeIQ & sam-voice-receptionist
