@@ -9,6 +9,9 @@
 <table align="center">
 <tr>
 <td>
+<img src="portrait.svg" alt="ASCII portrait of Sonu Singh" width="420" />
+</td>
+<td>
 
 ```bash
 $ cat profile.txt
