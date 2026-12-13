@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/pujarisonusingh-creator">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sonu+Singh+%F0%9F%91%8B;Computer+Science+Student;Developing+Real+World+Applications+and+Software+%26+HealthTech;TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Kotlin" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sonu+Singh+%F0%9F%91%8B;Computer+Science+Student;Developing+Real+World+Applications+and+Software+%26+HealthTech;TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Kotlin" alt="Typing intro" />
   </a>
 </p>
 
